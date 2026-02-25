@@ -1,0 +1,40 @@
+//Runtime Exceptions
+System.OverflowException
+System.IndexOutOfRangeException
+System.NullReferenceException
+System.DivideByZeroException
+System.InvalidCastException
+
+//Argument Exceptions
+System.ArgumentNullException
+System.ArgumentOutOfRangeException
+System.ArgumentException
+
+//IOExceptions
+System.IO.FileNotFoundException
+System.IO.DirectoryNotFoundException
+System.IO.PathTooLongException
+System.IO.EndOfStreamException
+System.IO.IOException
+
+System.ObjectDisposedException
+
+//Incorrect method execution exceptions
+System.InvalidOperationException
+System.NotSupportedException
+
+//Ad-hoc Exceptions for Java examples
+System.IllegalStateException
+System.ConcurrentModificationException
+System.NoSuchElementException
+
+//Special Ad-hoc Exception for Assert calls
+System.AssertFailedException
+
+//System Exceptions
+System.OperationCanceledException
+System.UnauthorizedAccessException
+System.NotImplementedException
+System.RankException
+System.TimeoutException
+System.Exception
